@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NovaSaaS – Supercharge your workflow</title>
+    <meta name="description" content="NovaSaaS helps teams automate tasks, collaborate in real-time, and ship faster. Try it free.">
+    <meta name="theme-color" content="#0ea5e9">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="images/favicon.ico">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="#top" class="brand" aria-label="NovaSaaS home">
+                <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2l9 5v10l-9 5-9-5V7l9-5zm0 2.2L5 7v10l7 3.9 7-3.9V7l-7-2.8z"/></svg>
+                <span>NovaSaaS</span>
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav id="primary-nav" class="nav">
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#testimonials">Stories</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact" class="btn btn--small">Get Demo</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
+                <span class="sun" aria-hidden="true">☀️</span>
+                <span class="moon" aria-hidden="true">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <h1>Supercharge your workflow</h1>
+                    <p>Automate repetitive tasks, collaborate in real-time, and deliver more with NovaSaaS. Loved by 50,000+ teams.</p>
+                    <form class="signup" id="signupForm" novalidate>
+                        <label class="sr-only" for="email">Work email</label>
+                        <input id="email" name="email" type="email" placeholder="Enter your work email" required>
+                        <button type="submit" class="btn">Start free trial</button>
+                        <small class="form-hint" id="emailHint">No credit card needed</small>
+                    </form>
+                    <div class="hero-badges" aria-label="Highlights">
+                        <span>✔ 14-day free trial</span>
+                        <span>✔ Cancel anytime</span>
+                        <span>✔ SSO & SOC2</span>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <div class="mockup" role="img" aria-label="Product UI preview">
+                        <div class="mockup-top"></div>
+                        <div class="mockup-body">
+                            <div class="mockup-chart"></div>
+                            <div class="mockup-list"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="logos" aria-label="Trusted by">
+            <div class="container logos-inner">
+                <span>Trusted by</span>
+                <ul>
+                    <li>Acme Corp</li>
+                    <li>Globex</li>
+                    <li>Initech</li>
+                    <li>Umbrella</li>
+                    <li>Stark</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2 class="section-title">Everything you need to ship faster</h2>
+                <div class="feature-grid">
+                    <article class="feature">
+                        <div class="icon">⚡</div>
+                        <h3>Automation</h3>
+                        <p>Create no-code workflows that connect tools and eliminate manual work.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon">🤝</div>
+                        <h3>Collaboration</h3>
+                        <p>Comment, assign, and track progress in real-time across teams.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon">🔒</div>
+                        <h3>Security</h3>
+                        <p>Enterprise SSO, SCIM, audit logs, and full data encryption at rest.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon">📊</div>
+                        <h3>Analytics</h3>
+                        <p>Dashboards and alerts to keep stakeholders aligned and informed.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon">🧩</div>
+                        <h3>Integrations</h3>
+                        <p>Native connectors for Slack, GitHub, Jira, Notion, and more.</p>
+                    </article>
+                    <article class="feature">
+                        <div class="icon">☁️</div>
+                        <h3>Cloud-native</h3>
+                        <p>Fast, reliable, and scalable. 99.99% uptime backed by SLA.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing">
+            <div class="container">
+                <div class="pricing-header">
+                    <h2 class="section-title">Simple pricing</h2>
+                    <div class="billing-toggle" role="group" aria-label="Billing period">
+                        <span>Monthly</span>
+                        <label class="switch">
+                            <input type="checkbox" id="billingSwitch" aria-label="Toggle annual billing">
+                            <span class="slider"></span>
+                        </label>
+                        <span>Annual <strong class="save">Save 20%</strong></span>
+                    </div>
+                </div>
+                <div class="pricing-grid">
+                    <article class="plan">
+                        <h3>Starter</h3>
+                        <p class="price" data-monthly="$12" data-annual="$9"><span class="amount">$12</span><span class="period">/mo</span></p>
+                        <ul class="plan-features">
+                            <li>Up to 3 projects</li>
+                            <li>Basic automation</li>
+                            <li>Email support</li>
+                        </ul>
+                        <button class="btn btn--secondary">Choose Starter</button>
+                    </article>
+                    <article class="plan plan--popular" aria-label="Most popular plan">
+                        <div class="badge">Most popular</div>
+                        <h3>Team</h3>
+                        <p class="price" data-monthly="$24" data-annual="$19"><span class="amount">$24</span><span class="period">/mo</span></p>
+                        <ul class="plan-features">
+                            <li>Unlimited projects</li>
+                            <li>Advanced automation</li>
+                            <li>Priority support</li>
+                        </ul>
+                        <button class="btn">Choose Team</button>
+                    </article>
+                    <article class="plan">
+                        <h3>Enterprise</h3>
+                        <p class="price" data-monthly="Custom" data-annual="Custom"><span class="amount">Custom</span></p>
+                        <ul class="plan-features">
+                            <li>SSO, SCIM, audit logs</li>
+                            <li>Dedicated success</li>
+                            <li>Uptime SLA</li>
+                        </ul>
+                        <button class="btn btn--outline">Contact sales</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials">
+            <div class="container">
+                <h2 class="section-title">What customers say</h2>
+                <div class="carousel" aria-roledescription="carousel">
+                    <button class="carousel-btn prev" aria-label="Previous">‹</button>
+                    <div class="carousel-track" id="carouselTrack">
+                        <figure class="slide current">
+                            <blockquote>“NovaSaaS cut our cycle time by 40% in two months.”</blockquote>
+                            <figcaption>— Alex, CTO at Acme</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <blockquote>“The automation builder is a game changer for our ops.”</blockquote>
+                            <figcaption>— Priya, Head of Ops at Globex</figcaption>
+                        </figure>
+                        <figure class="slide">
+                            <blockquote>“We replaced 4 tools and saved $50k annually.”</blockquote>
+                            <figcaption>— Chen, VP Eng at Initech</figcaption>
+                        </figure>
+                    </div>
+                    <button class="carousel-btn next" aria-label="Next">›</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq">
+            <div class="container">
+                <h2 class="section-title">Frequently asked questions</h2>
+                <div class="accordion" id="faqAccordion">
+                    <details>
+                        <summary>How does the free trial work?</summary>
+                        <p>You get full access for 14 days. No credit card required.</p>
+                    </details>
+                    <details>
+                        <summary>Can I cancel anytime?</summary>
+                        <p>Yes, cancel from settings or contact support. No questions asked.</p>
+                    </details>
+                    <details>
+                        <summary>Do you offer discounts for education or non-profits?</summary>
+                        <p>We offer 30% discounts. Contact sales with your org details.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container contact-inner">
+                <div class="contact-copy">
+                    <h2 class="section-title">Get a personalized demo</h2>
+                    <p>Tell us about your team and goals. We’ll tailor a walkthrough.</p>
+                    <ul class="contact-points">
+                        <li>Response within 1 business day</li>
+                        <li>Custom workflow recommendations</li>
+                        <li>Migrations and onboarding help</li>
+                    </ul>
+                </div>
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="field">
+                        <label for="name">Full name</label>
+                        <input id="name" name="name" type="text" required>
+                    </div>
+                    <div class="field">
+                        <label for="workEmail">Work email</label>
+                        <input id="workEmail" name="workEmail" type="email" required>
+                    </div>
+                    <div class="field">
+                        <label for="company">Company</label>
+                        <input id="company" name="company" type="text" required>
+                    </div>
+                    <div class="field">
+                        <label for="message">What are you looking to achieve?</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Request demo</button>
+                    <p class="form-msg" id="contactMsg" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <div class="container newsletter-inner">
+                <h3>Get product updates</h3>
+                <form id="newsletterForm" class="newsletter-form" novalidate>
+                    <label class="sr-only" for="newsletterEmail">Email</label>
+                    <input id="newsletterEmail" type="email" placeholder="you@company.com" required>
+                    <button class="btn btn--small" type="submit">Subscribe</button>
+                </form>
+                <p id="newsletterMsg" class="form-msg" role="status" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#top" class="brand">
+                    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l9 5v10l-9 5-9-5V7l9-5z"/></svg>
+                    <span>NovaSaaS</span>
+                </a>
+                <p>© <span id="year"></span> NovaSaaS Inc. All rights reserved.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <form class="footer-search" role="search">
+                <label class="sr-only" for="siteSearch">Search</label>
+                <input id="siteSearch" type="search" placeholder="Search docs (stub)">
+            </form>
+        </div>
+    </footer>
+
+    <script>
+        window.NovaAnalyticsQueue = [];
+        window.novaTrack = function(eventName, payload) {
+            window.NovaAnalyticsQueue.push({ eventName: eventName, payload: payload, ts: Date.now() });
+        };
+
+        // Smooth scroll for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Pricing toggle
+        const billingSwitch = document.getElementById('billingSwitch');
+        if (billingSwitch) {
+            billingSwitch.addEventListener('change', function() {
+                document.querySelectorAll('.price').forEach(price => {
+                    const isAnnual = billingSwitch.checked;
+                    const amount = isAnnual ? price.dataset.annual : price.dataset.monthly;
+                    price.querySelector('.amount').textContent = amount.replace(/[^0-9A-Za-z$]/g, '');
+                    if (price.querySelector('.period')) {
+                        price.querySelector('.period').textContent = isAnnual ? '/mo' : '/mo';
+                    }
+                });
+            });
+        }
+
+        // Signup form validation
+        const signupForm = document.getElementById('signupForm');
+        if (signupForm) {
+            signupForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const email = signupForm.email.value.trim();
+                const hint = document.getElementById('emailHint');
+                if (!email || !/^[^@]+@[^@]+\.[^@]+$/.test(email)) {
+                    hint.textContent = 'Please enter a valid email address.';
+                    hint.style.color = 'red';
+                } else {
+                    hint.textContent = 'Thank you! Check your inbox.';
+                    hint.style.color = 'green';
+                    signupForm.reset();
+                }
+            });
+        }
+
+        // Contact form validation
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const msg = document.getElementById('contactMsg');
+                let valid = true;
+                contactForm.querySelectorAll('input, textarea').forEach(input => {
+                    if (!input.value.trim()) valid = false;
+                });
+                if (!valid) {
+                    msg.textContent = 'Please fill in all fields.';
+                    msg.style.color = 'red';
+                } else {
+                    msg.textContent = 'Thank you! We’ll be in touch soon.';
+                    msg.style.color = 'green';
+                    contactForm.reset();
+                }
+            });
+        }
+
+        // Newsletter form validation
+        const newsletterForm = document.getElementById('newsletterForm');
+        if (newsletterForm) {
+            newsletterForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const email = document.getElementById('newsletterEmail').value.trim();
+                const msg = document.getElementById('newsletterMsg');
+                if (!email || !/^[^@]+@[^@]+\.[^@]+$/.test(email)) {
+                    msg.textContent = 'Please enter a valid email address.';
+                    msg.style.color = 'red';
+                } else {
+                    msg.textContent = 'Subscribed! Check your inbox for updates.';
+                    msg.style.color = 'green';
+                    newsletterForm.reset();
+                }
+            });
+        }
+
+        // Carousel functionality
+        const track = document.getElementById('carouselTrack');
+        if (track) {
+            const slides = Array.from(track.children);
+            let current = 0;
+            function showSlide(idx) {
+                slides.forEach((slide, i) => {
+                    slide.classList.toggle('current', i === idx);
+                });
+            }
+            document.querySelector('.carousel-btn.prev').addEventListener('click', () => {
+                current = (current - 1 + slides.length) % slides.length;
+                showSlide(current);
+            });
+            document.querySelector('.carousel-btn.next').addEventListener('click', () => {
+                current = (current + 1) % slides.length;
+                showSlide(current);
+            });
+        }
+
+        // Auto-update year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+    <script src="js/main.js" defer></script>
+</body>
+</html>
+
+
